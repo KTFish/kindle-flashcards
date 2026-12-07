@@ -173,3 +173,13 @@ flowchart TD
 
 > [!NOTE]
 > **Canonical Package Architecture:** Always use APM (`.apm/`) as the single canonical source of truth for skills in this repository. Skill primitives, references, and scripts are authored in `.apm/skills/kindle-flashcards/` and installed into target agent environments via `apm install`.
+
+---
+
+<div align="center">
+
+<img src="docs/assets/heatmap.svg" alt="Anki review heatmap" width="760">
+
+<p><strong><em>Run apm install and enjoy the flashcards from your favourite books!</em></strong></p>
+
+</div>
