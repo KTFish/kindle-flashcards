@@ -1,0 +1,16 @@
+name: kindle-flashcards
+version: 0.5.0
+description: Transform your Kindle highlights into Anki flashcards!
+targets:
+  - copilot
+  - gemini
+  - antigravity
+  - claude
+dependencies:
+  apm: []
+  mcp: []
+includes: auto
+devDependencies:
+  apm:
+    - KTFish/mermaid-skills#v0.2.2
+    - KTFish/genesis

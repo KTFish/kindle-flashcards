@@ -1,0 +1,16 @@
+[project]
+name = "kindle-flashcards"
+version = "0.5.0"
+description = "Transform your Kindle highlights into Anki flashcards!"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]
+
+[tool.pytest.ini_options]
+pythonpath = [".", ".apm/skills/kindle-flashcards/scripts"]
+testpaths = ["tests"]
