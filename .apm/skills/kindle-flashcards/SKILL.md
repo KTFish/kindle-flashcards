@@ -58,11 +58,15 @@ For each highlight in `new-highlights.json`:
 
 Commit the new cards and open a PR for human review:
 
+1. Check if the deck repository contains a pull request template (e.g. `.github/pull_request_template.md` or `.github/PULL_REQUEST_TEMPLATE.md`).
+2. If a template exists, read it and populate every field accurately using the values from this run (`Book`, `New flashcards` count, `Total flashcards` count in `deck.txt`, `Deck`, and `Used skills and versions` from `apm.yml` / `apm.lock.yaml`), removing placeholder `...` and HTML comments, and pass the filled template as `--body` to `gh pr create`.
+3. Otherwise, use a concise summary in `--body`.
+
 ```bash
 git add deck.txt
 git commit -m "feat(cards): add new flashcards from <book-title>"
 git push -u origin feat/add-flashcards-<book-slug>
-gh pr create --title "feat(cards): add flashcards from <book-title>" --body "Adds new flashcards generated with kindle-flashcards skill."
+gh pr create --title "feat(cards): add flashcards from <book-title>" --body "<filled PR template or summary>"
 ```
 
 ### 5. Automated Release (After PR Merge)
